@@ -1,0 +1,16 @@
+{
+  "name": "ssr-myth",
+  "private": true,
+  "packageManager": "pnpm@12.14.0",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "bench": "pnpm --filter @ssr-myth/bench run bench",
+    "start:all": "pnpm --parallel --filter \"./apps/*\" start"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.0",
+    "typescript": "^5.8.2"
+  }
+}

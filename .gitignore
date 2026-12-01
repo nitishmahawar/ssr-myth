@@ -1,0 +1,8 @@
+node_modules
+.next
+dist
+.turbo
+benchmark-report.json
+benchmark-report.md
+.DS_Store
+*.tsbuildinfo
